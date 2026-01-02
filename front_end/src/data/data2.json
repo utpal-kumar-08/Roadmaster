@@ -1,0 +1,25 @@
+{
+    "courses":[
+    {
+      "id": 1,
+      "title": "Get Real Time Updates on Traffic",
+      "slug": "traffic-management",
+      "description": "Have the power of the most-advanced traffic management system on your fingertips",
+      "isFeatured": true
+    },
+    {
+      "id": 2,
+      "title": "Predictive Analytics for Informed Decisions",
+      "slug": "public-transportation",
+      "description": "Leverage advanced algorithms to anticipate traffic patterns and bottlenecks.",
+      "isFeatured": true
+    },
+    {
+      "id": 3,
+      "title": "Intelligent Incident Response",
+      "slug": "intelligent-response",
+      "description": "Detect and respond to accidents, construction, and other disruptions in real-time, implementing dynamic rerouting to minimize the impact on traffic.",
+      "isFeatured": true
+    }
+  ]
+  }
